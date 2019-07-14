@@ -1,0 +1,1 @@
+&copy all right reserved by abdulvama 2018-2019
